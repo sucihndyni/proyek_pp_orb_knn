@@ -1,0 +1,24 @@
+{
+  "n_latih": 182,
+  "n_uji": 42,
+  "k": 3,
+  "metric": "cosine",
+  "weights": "distance",
+  "ukuran_kamus": 200,
+  "akurasi": 1.0,
+  "benar": 42,
+  "total": 42,
+  "presisi_susu": 1.0,
+  "recall_susu": 1.0,
+  "f1_susu": 1.0,
+  "confusion_matrix": [
+    [
+      21,
+      0
+    ],
+    [
+      0,
+      21
+    ]
+  ]
+}

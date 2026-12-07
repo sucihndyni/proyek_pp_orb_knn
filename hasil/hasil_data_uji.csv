@@ -1,0 +1,43 @@
+path,jajanan,label_benar,tebakan,peluang_susu,benar
+data_uji\mengandung_susu\biscuit_better (9).jpeg,biscuit_better,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\biscuit_better (10).jpeg,biscuit_better,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\biscuit_better (15).jpeg,biscuit_better,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\chiki_balls_choco (3).jpeg,chiki_balls_choco,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\chiki_balls_choco (11).jpeg,chiki_balls_choco,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\chiki_balls_choco (14).jpeg,chiki_balls_choco,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\chocolatos_rich_coklat (4).jpeg,chocolatos_rich_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\chocolatos_rich_coklat (10).jpeg,chocolatos_rich_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\chocolatos_rich_coklat (11).jpeg,chocolatos_rich_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\fugu_grilled_lobster (7).jpeg,fugu_grilled_lobster,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\fugu_grilled_lobster (13).jpeg,fugu_grilled_lobster,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\fugu_grilled_lobster (15).jpeg,fugu_grilled_lobster,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\hello_panda_coklat (6).jpeg,hello_panda_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\hello_panda_coklat (9).jpeg,hello_panda_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\hello_panda_coklat (10).jpeg,hello_panda_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\jetz_stick_coklat (1).jpeg,jetz_stick_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\jetz_stick_coklat (7).jpeg,jetz_stick_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\jetz_stick_coklat (12).jpeg,jetz_stick_coklat,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\pocky_mangga (5).jpeg,pocky_mangga,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\pocky_mangga (9).jpeg,pocky_mangga,mengandung susu,mengandung susu,1.0000,1
+data_uji\mengandung_susu\pocky_mangga (16).jpeg,pocky_mangga,mengandung susu,mengandung susu,1.0000,1
+data_uji\tidak_mengandung_susu\chiki_twist_jagung (1).jpeg,chiki_twist_jagung,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\chiki_twist_jagung (2).jpeg,chiki_twist_jagung,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\chiki_twist_jagung (11).jpeg,chiki_twist_jagung,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\chitato_lite_rumput_laut (6).jpeg,chitato_lite_rumput_laut,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\chitato_lite_rumput_laut (11).jpeg,chitato_lite_rumput_laut,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\chitato_lite_rumput_laut (15).jpeg,chitato_lite_rumput_laut,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\naraya_kuaci (7).jpeg,naraya_kuaci,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\naraya_kuaci (8).jpeg,naraya_kuaci,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\naraya_kuaci (10).jpeg,naraya_kuaci,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\qtela_bbq (5).jpeg,qtela_bbq,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\qtela_bbq (11).jpeg,qtela_bbq,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\qtela_bbq (12).jpeg,qtela_bbq,tidak mengandung susu,tidak mengandung susu,0.3772,1
+data_uji\tidak_mengandung_susu\sukro_original (4).jpeg,sukro_original,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\sukro_original (5).jpeg,sukro_original,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\sukro_original (7).jpeg,sukro_original,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\taro_bbq (1).jpeg,taro_bbq,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\taro_bbq (6).jpeg,taro_bbq,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\taro_bbq (7).jpeg,taro_bbq,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\tictic_stick_bawang (4).jpeg,tictic_stick_bawang,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\tictic_stick_bawang (5).jpeg,tictic_stick_bawang,tidak mengandung susu,tidak mengandung susu,0.0000,1
+data_uji\tidak_mengandung_susu\tictic_stick_bawang (12).jpeg,tictic_stick_bawang,tidak mengandung susu,tidak mengandung susu,0.0000,1
