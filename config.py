@@ -28,6 +28,6 @@ AMBANG_MIRIP = 0.70           # batas kemiripan minimum (0.70 = 70% untuk cosine
                               # ada di data latih tidak dipaksa masuk kelas aman/susu.
 
 # ---------- Pesan keluaran ----------
-PESAN_SUSU = "Produk mengandung allergen susu. Periksa komposisi pada kemasan."
-PESAN_TIDAK = "Produk tidak mengandung bahan allergen susu."
+PESAN_SUSU = "Produk mengandung alergen susu. Periksa komposisi pada kemasan."
+PESAN_TIDAK = "Produk tidak mengandung alergen susu."
 PESAN_RAGU = "Tidak dapat dipastikan. Periksa komposisi pada kemasan."

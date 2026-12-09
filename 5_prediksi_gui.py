@@ -7,7 +7,7 @@ Halaman 1 (Input):
 
 Halaman 2 (Hasil):
   - Menampilkan gambar yang diinputkan pengguna.
-  - Hasil deteksi (mengandung susu / tidak / tidak dapat dipastikan) dan informasi penting saja.
+  - Hasil deteksi (mengandung alergen susu / tidak / tidak dapat dipastikan) dan informasi penting saja.
   - Tombol Scan Ulang untuk kembali ke halaman input.
 
 Jalankan:
@@ -52,7 +52,7 @@ GAYA_STATUS = {
         "pill_fg": "#15803D",
         "accent": "#3D9A62",
         "circle_bg": "#EBF8F0",
-        "badge_teks": "✓  Tidak Mengandung Susu",
+        "badge_teks": "✓  Tidak Mengandung Alergen Susu",
         "label_nilai": "Tingkat Keyakinan",
         "pesan": config.PESAN_TIDAK,
     },
